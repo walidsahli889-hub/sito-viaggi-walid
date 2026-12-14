@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PrimaRotta</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <nav>
+        <a href="#main" id="linkViaggi">Viaggi Disponibili</a>
+        <a href="#chiSiamo">Chi Siamo</a>
+        <a href="#contattaci">Contattaci</a>
+    </nav>
+
+    <!-- Elenco dei viaggi (caricati dal database) -->
+    <section id="main">
+        <h1>PrimaRotta</h1>
+        <h3>Viaggi Disponibili</h3>
+        <div id="zonaViaggi" class="container"></div>
+    </section>
+
+    <!-- Dettaglio del viaggio scelto + prenotazione -->
+    <section id="paginaViaggio" class="nascosto">
+        <button type="button" class="btn" id="btnIndietro">&larr; Torna ai viaggi</button>
+
+        <img id="viaggioImmagine" src="" alt="">
+        <h2 id="viaggioTitolo"></h2>
+        <p id="viaggioDescrizione"></p>
+        <p><strong id="viaggioPrezzo"></strong></p>
+
+        <h3>Prenota questo viaggio</h3>
+        <form id="formPrenotazione">
+            <label for="nome">Nome e cognome</label>
+            <input type="text" id="nome" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" required>
+
+            <label for="persone">Numero di persone</label>
+            <select id="persone">
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+            </select>
+
+            <button type="submit" class="btn">Scegli e conferma</button>
+        </form>
+        <p id="esito"></p>
+    </section>
+
+    <section id="chiSiamo">
+        <h2>Chi Siamo</h2>
+        <p>Agenzia di viaggi specializzata in viaggi di gruppo e non.</p>
+    </section>
+
+    <section id="contattaci">
+        <h2>Contattaci</h2>
+        <p>Email: esempio@immaginazioneelavoro.it</p>
+        <p>Telefono: 3513481333</p>
+    </section>
+
+    <section id="footer">
+        <footer>
+            <div>Non so effettivamente cosa scrivere :D</div>
+        </footer>
+    </section>
+
+    <script src="./js/viaggi-data.js"></script>
+    <script src="./js/home.js"></script>
+</body>
+</html>

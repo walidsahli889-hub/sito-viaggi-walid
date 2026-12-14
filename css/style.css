@@ -1,0 +1,126 @@
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.nascosto{
+    display: none;
+}
+
+nav{
+    display: flex;
+    gap: 24px;
+    padding: 16px 24px;
+    background-color: black;
+}
+
+nav a{
+    color: aliceblue;
+    text-decoration: none;
+}
+
+#main, #chiSiamo, #contattaci, #paginaViaggio{
+    padding: 24px;
+}
+
+#main{
+    text-align: center;
+}
+
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+    padding: 24px 0;
+}
+
+.viaggio{
+    flex: 0 1 240px;
+    display: flex;
+    flex-direction: column;
+    background-color: black;
+    color: aliceblue;
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: left;
+}
+
+.viaggio-img{
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    display: block;
+}
+
+.viaggio-info{
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 12px;
+}
+
+.viaggio-titolo{
+    margin: 0;
+    font-size: 1.05rem;
+}
+
+.viaggio-descrizione, .viaggio-prezzo{
+    margin: 0;
+    font-size: 0.8rem;
+}
+
+.viaggio-link, .btn{
+    display: inline-block;
+    text-decoration: none;
+    color: whitesmoke;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    background-color: crimson;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+.viaggio-link{
+    margin-top: auto;
+    align-self: center;
+}
+
+/* Pagina viaggio */
+#paginaViaggio img{
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    border-radius: 8px;
+    margin: 16px 0;
+}
+
+#formPrenotazione{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    max-width: 320px;
+}
+
+#formPrenotazione input, #formPrenotazione select{
+    padding: 8px;
+    border: 1px solid gray;
+    border-radius: 4px;
+}
+
+#formPrenotazione .btn{
+    margin-top: 10px;
+}
+
+#esito{
+    font-weight: bold;
+}
+
+#footer footer{
+    padding: 16px;
+    text-align: center;
+    background-color: black;
+    color: aliceblue;
+}
